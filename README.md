@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shruti070107/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shruti070107/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/Shruti070107/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shruti070107/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3996-even-number-of-knight-moves](https://github.com/Shruti070107/Leetcode/tree/master/3996-even-number-of-knight-moves) |
 ## Dynamic Programming
 |  |
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Shruti070107/Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2256-minimum-average-difference](https://github.com/Shruti070107/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shruti070107/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shruti070107/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Union-Find
 |  |
 | ------- |
