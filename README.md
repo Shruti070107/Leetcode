@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Shruti070107/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Shruti070107/Leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Shruti070107/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/Shruti070107/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/Shruti070107/Leetcode/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shruti070107/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shruti070107/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Shruti070107/Leetcode/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Shruti070107/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3360-stone-removal-game](https://github.com/Shruti070107/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shruti070107/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shruti070107/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Shruti070107/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Shruti070107/Leetcode/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/Shruti070107/Leetcode/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/Shruti070107/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -472,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Shruti070107/Leetcode/tree/master/0572-subtree-of-another-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Shruti070107/Leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
